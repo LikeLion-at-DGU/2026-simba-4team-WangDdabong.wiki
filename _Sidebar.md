@@ -8,11 +8,17 @@
 
 * [[Convention]]
 
-## 🛠 Trouble Shooting
+## 🛠 [[Trouble Shooting]]
+<details>
+<summary>[[Backend Trouble Shooting]]</summary>
 
-* [[Trouble Shooting]]
-* [[Backend Trouble Shooting]]
-* [[Frontend Trouble Shooting]]
+* [[BE-001. 앱 추가 후 TypeError: argument of type 'function' is not iterable 에러]]
+</details>
+
+<details>
+<summary>[[Frontend Trouble Shooting]]</summary>
+
+</details>
 
 ## 🗂 Documents
 
