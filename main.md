@@ -4,4 +4,24 @@
 해당 위키에서 다루는 문서는 아래와 같습니다. (누르면 이동합니다)
 
 # 목차
-[[소개|main]]
+# 📚 Wiki
+
+## 🏠 Main
+
+* [[소개|main]]
+
+## 🧭 Convention
+
+* [[Convention]]
+
+## 🛠 Trouble Shooting
+
+* [[Trouble Shooting]]
+* [[Backend Trouble Shooting]]
+* [[Frontend Trouble Shooting]]
+
+## 🗂 Documents
+
+* [[Requirements]]
+* [[ERD]]
+
